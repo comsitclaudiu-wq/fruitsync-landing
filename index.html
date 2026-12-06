@@ -493,18 +493,18 @@
       <a href="https://buy.stripe.com/dRmaEY0oP4mZgJZbefgbm00" class="pbtn pbtn-ghost">Abonează-te lunar</a>
     </div>
     <div class="pcard featured">
-      <div class="pbadge">Cel mai bun raport</div>
+      <div class="pbadge" id="anualBadge">Cel mai bun raport</div>
       <div class="pplan">Anual</div>
-      <div class="pprice"><sup>RON</sup>399</div>
-      <div class="pperiod">pe an</div>
-      <div class="psave">Economisești 189 RON</div>
+      <div class="pprice" id="anualPret"><sup>RON</sup>399</div>
+      <div class="pperiod" id="anualPerioada">pe an</div>
+      <div class="psave" id="anualEconomie">Economisești 189 RON</div>
       <ul class="pfeatures">
         <li>Toate modulele incluse</li>
         <li>Actualizări automate</li>
         <li>Funcționare offline</li>
         <li>Suport prioritar</li>
       </ul>
-      <a href="https://buy.stripe.com/3cIcN62wXcTv9hxeqrgbm01" class="pbtn pbtn-solid">Abonează-te anual</a>
+      <a href="https://buy.stripe.com/aFadRa6Nd9HjdxN823gbm02" id="anualLink" class="pbtn pbtn-solid">Abonează-te anual</a>
     </div>
   </div>
   <p class="pricing-note">14 zile gratuit · Fără card necesar pentru trial · Anulare oricând</p>
@@ -586,5 +586,19 @@
   </div>
 </footer>
 
+<script>
+  // Ofertă de iarnă: până la 31.12.2026 23:59 (ora României) abonamentul anual costă
+  // 259 lei primul an (cod IARNA2027 aplicat automat). După această dată totul revine singur la 399 lei/an.
+  (function () {
+    if (Date.now() >= Date.UTC(2026, 11, 31, 21, 59, 59)) return;
+    var link = document.getElementById("anualLink");
+    if (!link) return;
+    link.href += "?prefilled_promo_code=IARNA2027";
+    document.getElementById("anualBadge").textContent = "Ofertă de iarnă −35%";
+    document.getElementById("anualPret").innerHTML = '<sup>RON</sup>259 <s style="font-size:.45em;opacity:.6">399</s>';
+    document.getElementById("anualPerioada").textContent = "primul an · apoi 399 RON/an";
+    document.getElementById("anualEconomie").textContent = "Ofertă valabilă până pe 31 decembrie";
+  })();
+</script>
 </body>
 </html>
