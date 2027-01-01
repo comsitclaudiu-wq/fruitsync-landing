@@ -133,18 +133,21 @@
   </div>
 
   <div class="section">
-    <h2>5. Date și persistență locală</h2>
-    <p>Aplicația stochează toate datele Utilizatorului (parcele, lucrări, recoltă, stocuri, contracte de arendă) exclusiv pe dispozitivul local al acestuia, în memoria browserului (localStorage) sau în profilul aplicației Electron.</p>
+    <h2>5. Datele Utilizatorului</h2>
+    <p>Datele introduse în Aplicație (parcele, lucrări, tratamente, recoltă, stocuri, costuri, contracte de arendă) se păstrează pe dispozitivul Utilizatorului și, la sincronizare, în contul său din cloud. Păstrarea în cloud permite folosirea pe mai multe dispozitive și recuperarea datelor în caz de pierdere.</p>
+    <p>Actele de identitate ale zilierilor rămân doar pe dispozitivul pe care au fost introduse și în fișierele de backup descărcate de Utilizator. Ele nu se pot recupera din cloud.</p>
+    <p>Datele aparțin Utilizatorului. Licențiatorul le poate accesa numai în situațiile descrise în <a href="/privacy">Politica de confidențialitate</a>: la cererea Utilizatorului, pentru remedierea unei defecțiuni ori recuperarea datelor sau când legea o impune.</p>
+    <p>Utilizatorul care introduce date despre alte persoane, cum sunt muncitorii sau proprietarii de teren, răspunde de dreptul de a le folosi și de informarea acestor persoane.</p>
     <div class="warning">
-      Licențiatorul nu are acces la datele Utilizatorului și nu le stochează pe niciun server. Utilizatorul este singurul responsabil pentru efectuarea de copii de rezervă (backup) ale datelor sale. Licențiatorul nu poate fi ținut responsabil pentru pierderea datelor cauzată de ștergerea cache-ului browserului, dezinstalarea aplicației, defectarea hardware sau orice altă cauză.
+      Licențiatorul face zilnic copii de rezervă ale datelor din cloud și păstrează ultimele 7 copii. Acestea nu înlocuiesc copiile proprii: Utilizatorul trebuie să descarce periodic un backup din Aplicație. Datele nesincronizate se pot pierde dacă se șterge memoria browserului, se dezinstalează Aplicația sau se defectează dispozitivul.
     </div>
   </div>
 
   <div class="section">
-    <h2>6. Date transmise către servicii externe</h2>
-    <p>Aplicația utilizează serviciul Open-Meteo (open-meteo.com) pentru datele meteorologice. Coordonatele GPS ale parcelelor configurate de Utilizator sunt transmise către Open-Meteo exclusiv pentru obținerea prognozei meteo locale. Această transmitere se face direct din dispozitivul Utilizatorului; Licențiatorul nu interceptează și nu stochează aceste date.</p>
-    <h3>6.1 Telemetrie și date de utilizare — viitor</h3>
-    <p>Licențiatorul intenționează să implementeze, în versiunile viitoare, o funcționalitate opțională de colectare anonimizată a datelor meteorologice în scop de cercetare. Această funcționalitate va fi activată exclusiv cu consimțământul explicit al Utilizatorului (opt-in) și poate fi dezactivată oricând.</p>
+    <h2>6. Servicii externe</h2>
+    <p>Aplicația folosește furnizori externi pentru găzduire, conturi, emailuri, plăți și prognoza meteo. Lista lor și datele pe care le primesc sunt în <a href="/privacy">Politica de confidențialitate</a>. Coordonatele parcelelor sunt transmise către Open-Meteo pentru prognoză, iar dacă alertele meteo sunt pornite, transmiterea se face și de pe serverul Aplicației.</p>
+    <h3>6.1 Rețeaua meteo, opțional</h3>
+    <p>Cu acordul explicit al Utilizatorului, Aplicația trimite zilnic valori meteo, lista culturilor și poziția exactă a locației, cu un identificator în locul numelui. Datele ajută la îmbunătățirea modelelor fenologice. Acordul poate fi retras oricând din Aplicație.</p>
   </div>
 
   <div class="section">
