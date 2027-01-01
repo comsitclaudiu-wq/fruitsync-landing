@@ -100,6 +100,11 @@
       .section { padding: 24px 20px; }
       footer { padding: 20px; flex-direction: column; }
     }
+    .section table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 14px; }
+    .section th, .section td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid rgba(15,110,86,0.12); color: var(--muted); line-height: 1.55; }
+    .section th { color: var(--deep); font-weight: 600; background: rgba(29,158,117,0.06); }
+    .section a, .highlight a { color: var(--mid); }
+    @media (max-width: 768px) { .section table { font-size: 13px; } .section th, .section td { padding: 6px; } }
   </style>
 </head>
 <body>
@@ -113,118 +118,106 @@
 </nav>
 
 <div class="hero">
-  <div class="hero-badge">GDPR Compliant</div>
+  <div class="hero-badge">Confidențialitate</div>
   <h1>Politica de Confidențialitate</h1>
-  <p>FruitSync · Versiunea 1.x · În vigoare de la 01.06.2026</p>
+  <p>FruitSync · Versiunea 2 · În vigoare de la 16.01.2027</p>
 </div>
 
 <div class="content">
 
+  <div class="highlight">Această versiune intră în vigoare pe 16 ianuarie 2027. Până atunci se aplică <a href="/privacy-2026.html">versiunea anterioară</a>.</div>
+
   <div class="section">
-    <h2>1. Operatorul de date</h2>
+    <h2>1. Pe scurt</h2>
     <ul>
-      <li>COMSIT CLAUDIU, Întreprindere Individuală</li>
-      <li>CUI: 47255833</li>
-      <li>Sediu: Copăcel nr. 59, jud. Brașov, România</li>
-      <li>Contact: claudiucomsit@yahoo.ro</li>
+      <li>Ai un cont FruitSync, iar datele livezii se salvează pe dispozitivul tău și, la sincronizare, în contul tău din cloud. Așa le poți recupera dacă pierzi dispozitivul.</li>
+      <li>Alți utilizatori nu văd datele tale. Excepția este pagina publică a unui lot, dacă alegi tu să o publici.</li>
+      <li>Nu vindem date și nu le folosim pentru reclame.</li>
+      <li>Administratorul aplicației poate ajunge tehnic la datele din cloud, dar le deschide doar în situațiile din secțiunea 5.</li>
+      <li>Poți cere oricând o copie a datelor sau ștergerea contului, la <a href="mailto:contact@fruitsync.ro">contact@fruitsync.ro</a>.</li>
     </ul>
   </div>
 
   <div class="section">
-    <h2>2. Principiul fundamental: date stocate local</h2>
-    <div class="highlight">
-      FruitSync este concepută ca o aplicație privacy by design. Datele dumneavoastră agricole (parcele, lucrări, recolte, stocuri, coordonate GPS, contracte de arendă) sunt stocate EXCLUSIV pe dispozitivul dumneavoastră local. Nu există server central, nu există cont de utilizator, nu există sincronizare cloud. Operatorul NU are acces la datele dumneavoastră agricole.
-    </div>
+    <h2>2. Cine răspunde de date</h2>
+    <p>Operatorul este Comsit Claudiu, Întreprindere Individuală, CUI 47255833, Copăcel nr. 59, jud. Brașov, România. Ne poți scrie la <a href="mailto:contact@fruitsync.ro">contact@fruitsync.ro</a>.</p>
+    <p>Dacă introduci date despre alte persoane, cum sunt muncitorii sau proprietarii de teren, tu decizi ce introduci și în ce scop. Noi le păstrăm doar pentru tine, ca persoană împuternicită. Tu trebuie să îi informezi pe cei ale căror date le introduci.</p>
   </div>
 
   <div class="section">
-    <h2>3. Datele procesate și scopul procesării</h2>
-    <h3>3.1 Date stocate local (exclusiv pe dispozitivul utilizatorului)</h3>
-    <p>Următoarele categorii de date sunt stocate local și NU sunt transmise Operatorului:</p>
+    <h2>3. Ce date folosim și de ce</h2>
+    <table><thead><tr><th>Date</th><th>La ce folosesc</th><th>Temei (art. 6 GDPR)</th></tr></thead><tbody><tr><td>Nume, email, parolă criptată</td><td>Crearea contului și autentificarea</td><td>Contract</td></tr><tr><td>Data intrărilor în cont, adresa IP, tipul dispozitivului</td><td>Securitate și rezolvarea problemelor</td><td>Interes legitim: protejarea conturilor</td></tr><tr><td>Parcele și poziția lor, lucrări, tratamente, recolte, stocuri, costuri, contracte de arendă, plățile de arendă către proprietari și impozitul reținut</td><td>Funcționarea aplicației și sincronizarea între dispozitive</td><td>Contract</td></tr><tr><td>Date despre muncitori: nume, telefon, plată, pontaj, dacă le introduci</td><td>Evidența ta de lucru</td><td>Stabilit de tine; noi prelucrăm la cererea ta</td></tr><tr><td>Codul licenței, tipul abonamentului, identificatorul de client Stripe</td><td>Activarea și administrarea abonamentului</td><td>Contract</td></tr><tr><td>Date de facturare</td><td>Documente fiscale</td><td>Obligație legală</td></tr><tr><td>Locația, culturile și stadiul lor, setările de alertă, abonarea la notificări</td><td>Alerte meteo, dacă le pornești</td><td>Contract</td></tr><tr><td>Măsurătorile stației tale și cheile ei de acces</td><td>Afișarea datelor stației, dacă o conectezi</td><td>Contract</td></tr><tr><td>Mesajele trimise prin formular sau email</td><td>Răspuns și asistență</td><td>Interes legitim: să îți răspundem</td></tr><tr><td>Acordul pentru noutăți și sondaje</td><td>Emailuri informative</td><td>Consimțământ</td></tr></tbody></table>
+    <p>Numele, emailul și parola sunt necesare pentru cont. Celelalte date le introduci dacă ai nevoie de funcțiile respective. Nu luăm decizii automate cu efecte juridice asupra ta.</p>
+    <p>Urmărim și câteva informații simple de utilizare: când ai intrat ultima dată și dacă ai adăugat date proprii. Temeiul este interesul legitim de a îmbunătăți aplicația și de a te ajuta să începi.</p>
+    <h3>Actul de identitate al zilierilor</h3>
+    <p>Actul de identitate sau CNP-ul unui zilier rămâne numai pe dispozitivul pe care îl introduci. Nu ajunge în cloud și nu apare pe celelalte dispozitive ale tale, deci nu îl putem recupera. Este inclus în fișierul de backup pe care îl descarci.</p>
+    <h3>Rețeaua meteo, opțional</h3>
+    <p>Dacă îți dai acordul, trimitem zilnic poziția exactă a locației, județul și localitatea, lista culturilor și valorile meteo ale zilei. Datele au un identificator în locul numelui. Poziția exactă poate totuși indica o fermă, deci nu le considerăm anonime. Poți retrage acordul din aplicație și nu mai trimitem date noi. Pentru ștergerea celor deja trimise, scrie-ne.</p>
+    <h3>Pagina publică a lotului, opțional</h3>
+    <p>Dacă publici un lot, oricine are linkul sau codul QR vede câmpurile bifate de tine, de exemplu numele fermei, telefonul sau tratamentele. Poți retrage pagina din aplicație.</p>
+  </div>
+
+  <div class="section">
+    <h2>4. Cât timp păstrăm datele</h2>
+    <table><thead><tr><th>Date</th><th>Durată</th></tr></thead><tbody><tr><td>Contul și datele livezii</td><td>Până ceri ștergerea contului, inclusiv după expirarea perioadei de probă sau a abonamentului</td></tr><tr><td>Datele de pe dispozitiv</td><td>Până le ștergi sau dezinstalezi aplicația</td></tr><tr><td>Copiile de rezervă</td><td>Ultimele 7 copii zilnice; datele șterse dispar din ele pe măsură ce sunt înlocuite</td></tr><tr><td>Documentele fiscale</td><td>Termenul prevăzut de lege</td></tr><tr><td>Mesajele de asistență</td><td>2 ani</td></tr><tr><td>Datele din rețeaua meteo</td><td>5 ani</td></tr></tbody></table>
+  </div>
+
+  <div class="section">
+    <h2>5. Cine are acces</h2>
+    <p>Administratorul aplicației deschide datele livezii tale numai:</p>
     <ul>
-      <li>Date despre exploatație: denumirea parcelelor, suprafețe, coordonate GPS, specii, soiuri, număr pomi, an plantare</li>
-      <li>Date de activitate: lucrări agricole, tratamente fitosanitare, recolte, stocuri, costuri</li>
-      <li>Date contractuale: contracte de arendă, date proprietari de teren, suprafețe arendate</li>
-      <li>Date financiare: costuri lucrări, prețuri recoltă, venituri estimate</li>
-      <li>Date meteorologice manuale: citiri introduse de utilizator de la stația proprie</li>
+      <li>când ne ceri ajutor și ești de acord;</li>
+      <li>când trebuie să rezolvăm o defecțiune sau să recuperăm date pierdute, doar cât este necesar;</li>
+      <li>când legea ne obligă.</li>
     </ul>
-    <p>Temeiul legal: Articolul 6 alin. (1) lit. (b) GDPR — executarea contractului (licența de utilizare).</p>
-
-    <h3>3.2 Date transmise către Open-Meteo (serviciu extern)</h3>
-    <p>Când utilizați modulul meteo cu sursa Furnizor public, aplicația transmite direct din dispozitivul dumneavoastră către api.open-meteo.com coordonatele GPS (latitudine, longitudine) ale locației configurate. Operatorul FruitSync NU interceptează sau stochează aceste date. Procesarea de către Open-Meteo este guvernată de politica de confidențialitate Open-Meteo (open-meteo.com/terms).</p>
-    <p>Temeiul legal: Articolul 6 alin. (1) lit. (f) GDPR — interes legitim.</p>
-
-    <h3>3.3 Date de identificare pentru Abonament</h3>
-    <p>La achiziționarea unui Abonament, Operatorul poate colecta: adresa de e-mail, numele și datele de facturare necesare emiterii documentelor fiscale. Aceste date sunt procesate pentru gestionarea Abonamentului, emiterea facturilor fiscale și comunicări legate de actualizări.</p>
-    <p>Temeiul legal: Articolul 6 alin. (1) lit. (b) GDPR — executarea contractului; lit. (c) — obligație legală (facturare).</p>
+    <p>Statisticile despre folosirea aplicației se fac numai pe grupuri de utilizatori, fără nume și fără a putea recunoaște o fermă.</p>
   </div>
 
   <div class="section">
-    <h2>4. Colectare viitoare — funcționalitate opțională de cercetare</h2>
-    <p>Operatorul intenționează să implementeze în versiunile viitoare o funcționalitate opțională de partajare anonimizată a datelor meteorologice în scop de cercetare agrometeorologică. Înainte de implementare:</p>
+    <h2>6. Furnizorii pe care îi folosim</h2>
+    <table><thead><tr><th>Furnizor</th><th>Ce face</th></tr></thead><tbody><tr><td>Supabase</td><td>Conturile și baza de date, găzduită în Irlanda (UE); un al doilea proiect pentru rețeaua meteo</td></tr><tr><td>Netlify</td><td>Găzduirea aplicației și a funcțiilor ei</td></tr><tr><td>Resend</td><td>Trimiterea emailurilor</td></tr><tr><td>Stripe</td><td>Plățile; datele cardului ajung la Stripe, nu la noi</td></tr><tr><td>GitHub</td><td>Păstrarea copiilor de rezervă criptate</td></tr><tr><td>Google (Gmail)</td><td>Corespondența cu tine</td></tr><tr><td>Anthropic (Claude)</td><td>Asistent folosit de administrator la întreținere și asistență; poate prelucra date de cont și, în situațiile din secțiunea 5, date ale livezii</td></tr><tr><td>Open-Meteo</td><td>Prognoza; primește coordonatele locației și adresa IP</td></tr><tr><td>OpenStreetMap (Nominatim)</td><td>Aflarea localității după coordonate</td></tr><tr><td>Cloudflare (cdnjs)</td><td>Livrarea bibliotecii pentru grafice; primește adresa IP</td></tr><tr><td>Ecowitt, Weather Underground</td><td>Citirea stației tale, dacă o conectezi prin ei</td></tr></tbody></table>
+    <p>Notificările pe telefon sau calculator trec prin serviciul browserului tău, de exemplu Google, Apple sau Mozilla.</p>
+    <p>Unii furnizori pot prelucra date în afara Spațiului Economic European. Transferul se face pe baza unei decizii de adecvare sau a clauzelor contractuale standard ale Comisiei Europene. Ne poți cere detalii.</p>
+  </div>
+
+  <div class="section">
+    <h2>7. Cum protejăm datele</h2>
     <ul>
-      <li>Utilizatorii vor fi notificați cu cel puțin 30 de zile înainte</li>
-      <li>Funcționalitatea va fi activată exclusiv prin consimțământ explicit (opt-in)</li>
-      <li>Datele colectate vor fi strict anonimizate</li>
-      <li>Consimțământul poate fi retras oricând din setările Aplicației</li>
+      <li>Conexiunea este criptată, iar parolele nu sunt păstrate în clar.</li>
+      <li>Regulile bazei de date permit fiecărui cont să citească doar datele proprii.</li>
+      <li>Copiile de rezervă sunt criptate, iar cheia este păstrată separat.</li>
     </ul>
-    <p>Temeiul legal (viitor): Articolul 6 alin. (1) lit. (a) GDPR — consimțământ explicit.</p>
+    <p>Datele de pe dispozitiv depind și de tine: folosește blocarea ecranului și deconectează-te pe dispozitive comune.</p>
   </div>
 
   <div class="section">
-    <h2>5. Durata stocării</h2>
-    <ul>
-      <li>Date locale pe dispozitiv: stocate indefinit, până la ștergerea manuală sau dezinstalarea Aplicației</li>
-      <li>Date de contact pentru Abonament: pe durata Abonamentului activ + 5 ani de la expirare</li>
-      <li>Facturi și documente fiscale: 10 ani conform legislației fiscale române</li>
-    </ul>
+    <h2>8. Drepturile tale</h2>
+    <p>Poți cere accesul la date, corectarea, ștergerea, restricționarea sau mutarea lor. Te poți opune prelucrărilor bazate pe interes legitim și îți poți retrage oricând consimțământul, fără efect asupra a ceea ce s-a făcut înainte.</p>
+    <p>Scrie la <a href="mailto:contact@fruitsync.ro">contact@fruitsync.ro</a>. Răspundem în cel mult o lună. Datele livezii le poți descărca și singur, cu butonul de backup din aplicație.</p>
+    <p>Dacă nu ești mulțumit de răspuns, poți depune o plângere la ANSPDCP, <a href="https://www.dataprotection.ro">dataprotection.ro</a>.</p>
   </div>
 
   <div class="section">
-    <h2>6. Drepturile dumneavoastră (GDPR)</h2>
-    <ul>
-      <li>Dreptul de acces (art. 15): puteți solicita o copie a datelor de contact deținute de Operator</li>
-      <li>Dreptul la rectificare (art. 16): puteți solicita corectarea datelor incorecte</li>
-      <li>Dreptul la ștergere (art. 17): puteți solicita ștergerea datelor de contact după expirarea perioadei legale</li>
-      <li>Dreptul la portabilitate (art. 20): datele agricole pot fi exportate oricând din Aplicație</li>
-      <li>Dreptul de opoziție (art. 21): puteți refuza oricând funcționalitatea opțională de colectare pentru cercetare</li>
-      <li>Dreptul de a depune plângere: puteți contacta ANSPDCP — www.dataprotection.ro</li>
-    </ul>
-    <p>Pentru exercitarea drepturilor, contactați claudiucomsit@yahoo.ro. Operatorul va răspunde în termen de 30 de zile.</p>
+    <h2>9. Stocarea în browser</h2>
+    <p>Aplicația folosește memoria browserului pentru autentificare, datele livezii și preferințe. Nu folosim module de publicitate sau de urmărire.</p>
   </div>
 
   <div class="section">
-    <h2>7. Securitatea datelor</h2>
-    <p>Datele agricole locale sunt protejate de mecanismele de securitate ale sistemului de operare și ale browserului. Operatorul recomandă:</p>
-    <ul>
-      <li>Realizarea regulată de backup-uri (funcția Export/Backup din Aplicație)</li>
-      <li>Menținerea sistemului de operare și a browserului actualizate</li>
-      <li>Utilizarea unui cont de utilizator cu parolă pe dispozitivul pe care este instalată Aplicația</li>
-    </ul>
-  </div>
-
-  <div class="section">
-    <h2>8. Transferuri internaționale de date</h2>
-    <p>Coordonatele GPS transmise Open-Meteo pot fi procesate pe servere situate în afara UE/SEE. Open-Meteo aplică garanțiile adecvate conform GDPR. Datele de contact pentru Abonament sunt procesate pe servere situate în UE sau cu garanții adecvate conform art. 46 GDPR.</p>
-  </div>
-
-  <div class="section">
-    <h2>9. Modificări ale Politicii</h2>
-    <p>Operatorul poate actualiza prezenta Politică. Utilizatorul va fi notificat prin e-mail și/sau prin notificare în Aplicație cu cel puțin 14 zile înainte de intrarea în vigoare a modificărilor semnificative.</p>
+    <h2>10. Modificări</h2>
+    <p>Te anunțăm prin email sau în aplicație cu cel puțin 14 zile înainte de o modificare importantă.</p>
   </div>
 
   <div class="contact-box">
-    <h2>10. Contact</h2>
-    <p>Pentru orice întrebări sau solicitări privind prelucrarea datelor cu caracter personal:</p>
-    <p style="margin-top:12px">COMSIT CLAUDIU, Întreprindere Individuală<br>
-    E-mail: <a href="mailto:claudiucomsit@yahoo.ro">claudiucomsit@yahoo.ro</a><br>
+    <h2>Contact</h2>
+    <p>COMSIT CLAUDIU, Întreprindere Individuală<br>
+    E-mail: <a href="mailto:contact@fruitsync.ro">contact@fruitsync.ro</a><br>
     Adresă: Copăcel nr. 59, jud. Brașov, România</p>
   </div>
 
 </div>
 
 <footer>
-  <span>© 2026 FruitSync · COMSIT CLAUDIU II · Brașov, România</span>
+  <span>© 2027 FruitSync · COMSIT CLAUDIU II · Brașov, România</span>
   <div style="display:flex;gap:20px">
     <a href="/">Acasă</a>
     <a href="/terms">EULA</a>

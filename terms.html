@@ -89,10 +89,12 @@
 <div class="hero">
   <div class="hero-badge">Licență utilizator</div>
   <h1>Acord de Licență (EULA)</h1>
-  <p>FruitSync · Versiunea 1.x · În vigoare de la 01.06.2026</p>
+  <p>FruitSync · Versiunea 2 · În vigoare de la 16.01.2027</p>
 </div>
 
 <div class="content">
+
+  <div class="warning">Această versiune intră în vigoare pe 16 ianuarie 2027. Până atunci se aplică <a href="/terms-2026.html">versiunea anterioară</a>.</div>
 
   <div class="section">
     <h2>1. Definiții</h2>
@@ -100,6 +102,7 @@
       <li><strong>Aplicația</strong> — software-ul FruitSync, inclusiv toate componentele, fișierele, actualizările și documentația aferentă</li>
       <li><strong>Licențiatorul</strong> — COMSIT CLAUDIU, Întreprindere Individuală, CUI: 47255833, Copăcel nr. 59, jud. Brașov, România</li>
       <li><strong>Licențiatul / Utilizatorul</strong> — persoana fizică sau juridică care instalează sau utilizează Aplicația</li>
+      <li><strong>Contul</strong> — contul creat de Utilizator în Aplicație, cu adresă de email și parolă, la care sunt legate datele și licența sa</li>
       <li><strong>Perioada de probă</strong> — intervalul de timp limitat, gratuit, de 14 zile calendaristice</li>
       <li><strong>Abonament</strong> — licența cu plată periodică (lunară sau anuală) care acordă acces complet la Aplicație</li>
     </ul>
@@ -109,7 +112,7 @@
     <h2>2. Acordarea licenței</h2>
     <p>Sub rezerva respectării prezentului EULA și a achitării taxelor aplicabile, Licențiatorul acordă Licențiatului o licență limitată, neexclusivă, netransferabilă și revocabilă de a instala și utiliza Aplicația exclusiv în scopuri agricole proprii.</p>
     <h3>2.1 Perioada de probă</h3>
-    <p>La prima instalare, Aplicația poate fi utilizată gratuit pentru o perioadă de probă de 14 zile calendaristice. La expirarea perioadei de probă, accesul la funcționalitățile complete este condiționat de activarea unui Abonament activ. Datele introduse în perioada de probă nu se șterg la expirarea acesteia.</p>
+    <p>De la prima autentificare în Cont, Aplicația poate fi utilizată gratuit pentru o perioadă de probă de 14 zile calendaristice. La expirarea perioadei de probă, accesul la funcționalitățile complete este condiționat de activarea unui Abonament activ. Datele introduse în perioada de probă nu se șterg la expirarea acesteia.</p>
     <h3>2.2 Abonament</h3>
     <p>Abonamentul se poate achiziționa lunar sau anual, la prețurile afișate pe site-ul oficial. Abonamentul se reînnoiește automat la finalul fiecărei perioade, dacă nu este anulat de Utilizator cu cel puțin 5 zile înainte de data reînnoirii. Licențiatorul va notifica Utilizatorul prin e-mail cu cel puțin 7 zile înainte de reînnoire.</p>
   </div>
@@ -133,18 +136,27 @@
   </div>
 
   <div class="section">
-    <h2>5. Date și persistență locală</h2>
-    <p>Aplicația stochează toate datele Utilizatorului (parcele, lucrări, recoltă, stocuri, contracte de arendă) exclusiv pe dispozitivul local al acestuia, în memoria browserului (localStorage) sau în profilul aplicației Electron.</p>
+    <h2>5. Datele Utilizatorului</h2>
+    <p>Datele introduse în Aplicație (parcele, lucrări, tratamente, recoltă, stocuri, costuri, echipă și pontaje, contracte și plăți de arendă) se păstrează pe dispozitivul Utilizatorului și, la sincronizare, în contul său din cloud. Păstrarea în cloud permite folosirea pe mai multe dispozitive și recuperarea datelor în caz de pierdere.</p>
+    <p>Actele de identitate ale zilierilor rămân doar pe dispozitivul pe care au fost introduse și în fișierele de backup descărcate de Utilizator. Ele nu se pot recupera din cloud.</p>
+    <p>Datele aparțin Utilizatorului. Licențiatorul le poate accesa numai în situațiile descrise în <a href="/privacy">Politica de confidențialitate</a>: la cererea Utilizatorului, pentru remedierea unei defecțiuni ori recuperarea datelor sau când legea o impune.</p>
+    <p>Utilizatorul care introduce date despre alte persoane, cum sunt muncitorii sau proprietarii de teren, răspunde de dreptul de a le folosi și de informarea acestor persoane.</p>
     <div class="warning">
-      Licențiatorul nu are acces la datele Utilizatorului și nu le stochează pe niciun server. Utilizatorul este singurul responsabil pentru efectuarea de copii de rezervă (backup) ale datelor sale. Licențiatorul nu poate fi ținut responsabil pentru pierderea datelor cauzată de ștergerea cache-ului browserului, dezinstalarea aplicației, defectarea hardware sau orice altă cauză.
+      Licențiatorul face zilnic copii de rezervă ale datelor din cloud și păstrează ultimele 7 copii. Acestea nu înlocuiesc copiile proprii: Utilizatorul trebuie să descarce periodic un backup din Aplicație. Datele nesincronizate se pot pierde dacă se șterge memoria browserului, se dezinstalează Aplicația sau se defectează dispozitivul.
     </div>
   </div>
 
   <div class="section">
-    <h2>6. Date transmise către servicii externe</h2>
-    <p>Aplicația utilizează serviciul Open-Meteo (open-meteo.com) pentru datele meteorologice. Coordonatele GPS ale parcelelor configurate de Utilizator sunt transmise către Open-Meteo exclusiv pentru obținerea prognozei meteo locale. Această transmitere se face direct din dispozitivul Utilizatorului; Licențiatorul nu interceptează și nu stochează aceste date.</p>
-    <h3>6.1 Telemetrie și date de utilizare — viitor</h3>
-    <p>Licențiatorul intenționează să implementeze, în versiunile viitoare, o funcționalitate opțională de colectare anonimizată a datelor meteorologice în scop de cercetare. Această funcționalitate va fi activată exclusiv cu consimțământul explicit al Utilizatorului (opt-in) și poate fi dezactivată oricând.</p>
+    <h2>6. Servicii externe</h2>
+    <p>Aplicația folosește furnizori externi pentru găzduire, conturi, emailuri, plăți și prognoza meteo. Lista lor și datele pe care le primesc sunt în <a href="/privacy">Politica de confidențialitate</a>. Coordonatele parcelelor sunt transmise către Open-Meteo pentru prognoză, iar dacă alertele meteo sunt pornite, transmiterea se face și de pe serverul Aplicației.</p>
+    <h3>6.1 Rețeaua meteo, opțional</h3>
+    <p>Cu acordul explicit al Utilizatorului, Aplicația trimite zilnic valori meteo, lista culturilor și poziția exactă a locației, cu un identificator în locul numelui. Datele ajută la îmbunătățirea modelelor fenologice. Acordul poate fi retras oricând din Aplicație.</p>
+    <h3>6.2 Alerte meteo, opțional</h3>
+    <p>Dacă Utilizatorul pornește alertele, serverul Aplicației verifică periodic prognoza pentru locația sa și trimite notificări pe dispozitiv sau prin email. Alertele pot întârzia sau lipsi, de exemplu când un furnizor extern nu răspunde, și nu înlocuiesc urmărirea directă a vremii.</p>
+    <h3>6.3 Stații meteo conectate, opțional</h3>
+    <p>Utilizatorul poate conecta o stație proprie sau un cont Ecowitt ori Weather Underground. Măsurătorile și cheile de acces ale stației se păstrează pe serverul Aplicației, numai pentru afișarea datelor și alerte. Stația poate fi deconectată oricând din Aplicație.</p>
+    <h3>6.4 Pagina publică a lotului, opțional</h3>
+    <p>Dacă Utilizatorul publică un lot, oricine are linkul sau codul QR de pe etichetă vede informațiile bifate de Utilizator. Utilizatorul răspunde de corectitudinea lor și poate retrage pagina oricând din Aplicație.</p>
   </div>
 
   <div class="section">
@@ -152,6 +164,7 @@
     <div class="warning">
       APLICAȚIA ESTE FURNIZATĂ "CA ATARE" (AS IS), FĂRĂ GARANȚII DE NICIUN FEL. Licențiatorul nu garantează că Aplicația va funcționa neîntrerupt, că datele meteorologice sunt exacte, sau că rapoartele generate îndeplinesc cerințele specifice ale autorităților AFIR, APIA sau ANSVSA. Utilizatorul este responsabil pentru verificarea conformității documentelor generate cu cerințele legale în vigoare.
     </div>
+    <p>Calculele și recomandările Aplicației au caracter informativ: dozele și amestecurile, pauzele înainte de recoltare și de reintrare, limitele de nutrienți, modelele de boli, fereastra de stropire, stadiile fenologice, costurile și impozitul pe arendă. Ele nu înlocuiesc eticheta produsului, avizul unui specialist sau consultanța fiscală ori juridică. Decizia și răspunderea pentru lucrările efectuate, pentru registrele obligatorii și pentru declarațiile fiscale rămân ale Utilizatorului.</p>
   </div>
 
   <div class="section">
@@ -186,9 +199,9 @@
   <div class="contact-box">
     <h2>Contact</h2>
     <p>COMSIT CLAUDIU, Întreprindere Individuală<br>
-    E-mail: <a href="mailto:claudiucomsit@yahoo.ro">claudiucomsit@yahoo.ro</a><br>
+    E-mail: <a href="mailto:contact@fruitsync.ro">contact@fruitsync.ro</a><br>
     Adresă: Copăcel nr. 59, jud. Brașov, România</p>
-    <p style="margin-top:12px">© 2026 COMSIT CLAUDIU ÎNTREPRINDERE INDIVIDUALĂ. Toate drepturile rezervate.</p>
+    <p style="margin-top:12px">© 2027 COMSIT CLAUDIU ÎNTREPRINDERE INDIVIDUALĂ. Toate drepturile rezervate.</p>
   </div>
 
 </div>
